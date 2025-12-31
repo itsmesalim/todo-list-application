@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- cdn for font family  -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- cdn for font awesome   -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+
+    <!-- cdn for sweetalert2   -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- cdn for toastifyjs   -->
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css"
+    />
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/toastify-js"
+    ></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="todo-header">
+        <h2>ToDo List</h2>
+        <!-- <i class="fa-solid fa-list-check"></i> -->
+      </div>
+
+      <div class="todo-body">
+        <input
+          type="text"
+          id="todoText"
+          class="todo-input"
+          placeholder="Add your items"
+          oninput="clearError()"
+        />
+
+        <!-- <span id="addUpdateClick" onclick="createToDoItems();">
+          <i class="fa-solid fa-plus"></i>
+        </span> -->
+
+        <i
+          class="fa-solid fa-plus"
+          id="addUpdateClick"
+          onclick="createToDoItems();"
+        ></i>
+      </div>
+
+      <h5 id="Alert"></h5>
+      <ul id="list-items" class="list-items"></ul>
+    </div>
+  </body>
+
+  <script src="script.js"></script>
+</html>
+
+
+<!-- echo "# todo-list-application" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/itsmesalim/todo-list-application.git
+git push -u origin main -->
